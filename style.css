@@ -1,0 +1,132 @@
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background: #f8f7f7;
+padding: 40px 20px;
+display: flex;
+justify-content: center;
+align-items: flex-start;
+min-height: 100vh;
+}
+
+h2 {
+text-align: center;
+color: #1c1e21;
+margin-bottom: 24px;
+font-size: 28px;
+}
+
+form {
+background: #ffffff;
+padding: 30px 40px;
+border-radius: 8px;
+box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+width: 100%;
+max-width: 480px;
+}
+
+div {
+margin-bottom: 16px;
+}
+
+label {
+display: block;
+margin-bottom: 6px;
+color: #4b4f56;
+font-weight: 600;
+font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="file"],
+select {
+width: 100%;
+padding: 11px 12px;
+border: 1px solid #dddfe2;
+border-radius: 6px;
+font-size: 15px;
+color: #1c1e21;
+transition: border-color 0.2s;
+}
+
+input:focus,
+select:focus {
+outline: none;
+border-color: #1877f2;
+box-shadow: 0 0 0 2px rgba(24, 119, 242, 0.2);
+}
+
+input[type="file"] {
+padding: 8px;
+cursor: pointer;
+}
+
+input[type="radio"] {
+width: auto;
+margin-right: 6px;
+margin-left: 12px;
+cursor: pointer;
+}
+
+input[type="radio"]:first-of-type {
+margin-left: 0;
+}
+
+label[for="male"],
+label[for="female"] {
+display: inline;
+font-weight: 400;
+margin-right: 15px;
+cursor: pointer;
+}
+
+input[type="checkbox"] {
+width: auto;
+margin-right: 8px;
+cursor: pointer;
+}
+
+label[for="terms"] {
+display: inline;
+font-weight: 400;
+cursor: pointer;
+}
+
+br {
+display: none;
+}
+
+button {
+width: 100%;
+padding: 12px;
+background: #1877f2;
+color: #ffffff;
+border: none;
+border-radius: 6px;
+font-size: 16px;
+font-weight: 600;
+cursor: pointer;
+margin-top: 8px;
+transition: background 0.2s;
+}
+
+button:hover {
+background: #166fe5;
+}
+
+button:active {
+transform: scale(0.98);
+}
+
+input.invalid,
+select.invalid {
+border-color: #e41e3f;
+}
